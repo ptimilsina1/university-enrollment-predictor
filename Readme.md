@@ -174,8 +174,8 @@ Contributions are welcome! Please follow these steps:
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Contact
-[Your Name] - [your.email@example.com]
-Project Link: [https://github.com/yourusername/university-enrollment-predictor](https://github.com/yourusername/university-enrollment-predictor)
+Pratap Timilsina - ptimilsina.data@gmail.com
+Project Link: [https://github.com/ptimilsina1/university-enrollment-predictor](https://github.com/ptimilsina1/university-enrollment-predictor)
 ```
 
 ### Key Sections Explained:
