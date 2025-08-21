@@ -176,26 +176,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Contact
 Pratap Timilsina - ptimilsina.data@gmail.com
 Project Link: [https://github.com/ptimilsina1/university-enrollment-predictor](https://github.com/ptimilsina1/university-enrollment-predictor)
-```
-
-### Key Sections Explained:
-
-1. **Problem Statement**: Clearly defines the business value of the project
-2. **Dataset Table**: Provides a clear reference for all features
-3. **Installation**: Step-by-step setup instructions
-4. **Model Architecture**: Details both preprocessing and modeling approaches
-5. **Evaluation Metrics**: Explains how model performance is measured
-6. **Sample Output**: Shows what to expect when running the code
-7. **Key Findings**: Highlights important insights from the model
-8. **Deployment Example**: Shows how to use the trained model for predictions
-9. **Contributing Guidelines**: Encourages collaboration
-10. **License and Contact**: Standard project information
-
-This README provides comprehensive documentation that would allow:
-- New users to understand and use the project
-- Data scientists to reproduce the results
-- Stakeholders to understand the value and findings
-- Developers to contribute to the project
-- Operations teams to deploy the model
-
-The requirements.txt file specifies exact versions to ensure reproducibility while allowing for minor updates in the same minor version range.
